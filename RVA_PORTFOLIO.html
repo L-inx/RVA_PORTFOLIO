@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Reading Visual Arts</title>
+    <link rel="stylesheet" href="RVA_PORTFOLIO.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">PORTFOLIO</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#statement">Statement</a></li>
+            <li><a href="#modules">Modules</a></li>
+        </ul>
+        <button id="theme-toggle">🌓</button>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>QUIMING, TRISTAN JAMES O.</h1>
+            <h3>Reading Visual Arts (GE ELEC 3)</h3>
+            <p>Section: BSIT 2F | quimingtristan@gmail.com</p>
+            <a href="#toc" class="btn">View Portfolio</a>
+        </div>
+    </header>
+
+    <section id="toc" class="section">
+        <h2 class="section-title">Table of Contents</h2>
+        <div class="toc-grid">
+            <a href="#statement">Artist Statement</a>
+            <a href="#mod1">Module 1</a>
+            <a href="#mod3">Module 3</a>
+            <a href="#mod5">Module 5</a>
+            <a href="#mod8">Module 8</a>
+            <a href="#mod9">Module 9</a>
+            <a href="#mod10">Module 10</a>
+            <a href="#mod11">Module 11</a>
+        </div>
+    </section>
+
+    <section id="statement" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Artist Statement</h2>
+            <div class="statement-card">
+                <p>
+                    As a BSIT student, my world is typically defined by syntax and screens. However, through this course, I have come to realize that the boundary between technology and artistry is fluid. This portfolio documents my transition from a purely functional perspective of digital environments to a deeper appreciation of visual language.
+                </p>
+                <p>
+                  My work reflects a synthesis of traditional techniques—such as pencil sketching and physical collage—with the digital tools I use daily. By exploring mediums like meme creation, infographic design, and digital poster composition, I have sought to prove that art is as practical as it is expressive. This journey has reshaped my understanding of design, teaching me that even the most clinical visual choices in an IT context carry the power to tell a compelling story.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="modules" class="section">
+        <div class="container">
+            <h2 class="section-title">Module Outputs</h2>
+            <div id="mod1" class="module-block">
+                <h3>Module 1: Digital Visual World Collage</h3>
+                <p>A visual exploration of the digital landscape and its impact on modern perception.</p>
+                <div class="image-grid">
+                    <div class="img-container"><img src="https://i.imgur.com/Yk7uDIz.jpeg" alt="Module 1 Image 1"></div>
+                </div>
+            </div>
+            <div id="mod3" class="module-block">
+                <h3>Module 3: Abstract Composition</h3>
+                <p>Experimenting with geometric forms and color theory to convey emotion without literal representation.</p>
+                <div class="image-grid">
+                    <div class="img-container"><img src="https://i.imgur.com/3xHxaSR.jpeg" alt="Module 3 Image 1"></div>
+                </div>
+            </div>
+
+            <div id="mod5" class="module-block">
+                <h3>Module 5: Filipino-Inspired Pattern Design</h3>
+                <p>A modern take on traditional weaving patterns and indigenous motifs from the Philippines.</p>
+                <div class="image-grid">
+                    <div class="img-container"><img src="https://i.imgur.com/Yw9mn5p.jpeg" alt="Module 5 Image 1"></div>
+                </div>
+            </div>
+            <div id="mod8" class="module-block">
+                <h3>Module 8: Digital Poster</h3>
+                <p>Applying visual hierarchy and typography principles to promote an IT-related advocacy.</p>
+                <div class="image-grid">
+                    <div class="img-container"><img src="https://i.imgur.com/A3KKDmu.jpeg" alt="Module 8 Image 1"></div>
+                </div>
+            </div>
+            <div id="mod9" class="module-block">
+                <h3>Module 9: Photo Narrative Series</h3>
+                <p>A sequence of three photographs telling a cohesive story through lighting and framing.</p>
+                <div class="image-grid">
+                    <div class="img-container"><img src="https://i.imgur.com/e3ZX4Zb.jpeg" alt="Photo 1"></div>
+                    <div class="img-container"><img src="https://i.imgur.com/MAFtyXV.jpeg" alt="Photo 2"></div>
+                    <div class="img-container"><img src="https://i.imgur.com/rGTMZPj.jpeg" alt="Photo 3"></div>
+                </div>
+            </div>
+            <div id="mod10" class="module-block">
+                <h3>Module 10: Infographic (IT Topic)</h3>
+                <p>Translating complex technical data into a clear and engaging visual layout.</p>
+                <div class="image-grid">
+                    <div class="img-container"><img src="https://i.imgur.com/ZFoi1sy.jpeg" alt="Infographic 1"></div>
+                </div>
+            </div>
+            <div id="mod11" class="module-block">
+                <h3>Module 11: Meme Series Creation</h3>
+                <p>Analyzing the intersection of visual culture, humor, and social commentary.</p>
+                <div class="image-grid">
+                    <div class="img-container"><img src="https://i.imgur.com/ob7O2KF.jpeg" alt="Meme 1"></div>                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>QUIMING, TRISTAN JAMES O. | Reading Visual Arts (GE ELEC 3)</p>
+        <p>&copy; 2026 All Rights Reserved</p>
+    </footer>
+
+    <div id="modal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="full-img">
+    </div>
+
+    <script src="RVA_PORTFOLIO.js"></script>
+</body>
+</html>
